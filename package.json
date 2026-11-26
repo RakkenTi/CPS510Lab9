@@ -1,0 +1,15 @@
+{
+  "name": "cps510-a9-car-rental",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CPS510 Assignment 9 + Bonus: car rental database with a Node.js API, a SolidJS web UI and a CLI menu",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix client run build",
+    "typecheck": "npm --prefix server run typecheck && npm --prefix client run typecheck",
+    "start": "npm --prefix server start",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "menu": "npm --prefix server run menu"
+  }
+}

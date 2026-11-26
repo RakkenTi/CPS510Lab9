@@ -1,0 +1,25 @@
+{
+  "name": "cps510-car-rental-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CPS510 A9/Bonus - Oracle backed API and CLI menu for the car rental database",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "menu": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "oracledb": "^6.7.0",
+    "tsx": "^4.23.15"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.25",
+    "@types/node": "^26.6.11",
+    "@types/oracledb": "^6.10.4",
+    "typescript": "^5.9.3"
+  }
+}
